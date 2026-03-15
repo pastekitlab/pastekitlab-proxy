@@ -1,0 +1,18 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+spring:
+  thymeleaf:
+    enabled: true
+    mode: HTML
+    cache: false
+    prefix: classpath:/templates/
+    suffix: .html
+
+logging:
+  level:
+    com.pastekit.proxy: DEBUG
+    org.springframework.web: DEBUG
+    org.thymeleaf: DEBUG
